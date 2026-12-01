@@ -1,0 +1,20 @@
+{
+    "name": "builtbychance/php-backend-notes",
+    "description": "Runnable labs for the Chinese PHP backend review notes.",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "ext-filter": "*",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*",
+        "ext-session": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Review\\": "src/"
+        }
+    },
+    "scripts": {
+        "review": "@php bin/review.php"
+    }
+}
