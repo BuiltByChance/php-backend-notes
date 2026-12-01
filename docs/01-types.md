@@ -62,7 +62,7 @@ $page = filter_var('2', FILTER_VALIDATE_INT, $range);  // int(2)
 
 ## 5. 用最小货币单位结算
 
-PHP 常用的二进制浮点数只能近似表示某些十进制小数。第 5 组中 `(0.1 + 0.2) === 0.3` 得到 `false`。订单示例约定金额以人民币分保存，单价 `1249` 分乘以数量 `3`，结果为整数 `3747` 分。这个约定适用于金额精度固定、且运算结果仍在整数范围内的业务。[PHP 手册 · 浮点数精度](https://www.php.net/manual/zh/language.types.float.php#language.types.float.precision)
+PHP 常用的二进制浮点数只能近似表示某些十进制小数。第 5 组中 `(0.1 + 0.2) === 0.3` 得到 `false`。订单示例约定金额以人民币分保存，单价 `1249` 分乘以数量 `3`，结果为整数 `3747` 分。这个约定适用于金额精度固定、且运算结果仍在整数范围内的业务。[PHP 手册 · 浮点数精度](https://www.php.net/manual/zh/language.types.float.php)
 
 ## 合上笔记再答
 
